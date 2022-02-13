@@ -1,5 +1,9 @@
-## Parte 1: Se identifican cuales son las variables
+## Parte 1 "Lenguaje ensamblador": Se identifican cuales son las variables
 ![image](https://user-images.githubusercontent.com/67983433/153740313-0a9155cc-4b18-493b-bcc9-77a3c34edd64.png)
+## Parte 1 "Lenguaje alto nivel (C#):
+![image](https://user-images.githubusercontent.com/67983433/153778766-2b05ce3f-a4d6-43ff-9a8b-a647d2cd6be8.png)
+
+
 ## Parte 2: Se da la instrucción de que se pinte en blanco, osea que la pantalla siga como en su inicio
 ![image](https://user-images.githubusercontent.com/67983433/153740349-d329224e-8d23-41f3-b34c-2fa5db1164c6.png)
 ## Parte 3: Ahora se pinta la pantalla de negro
