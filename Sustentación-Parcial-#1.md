@@ -1,4 +1,4 @@
-## Parte 1: Se identifican cuales son las variables y la lectura de las teclas
+## Parte 1: Se identifican cuales son las variables
 ![image](https://user-images.githubusercontent.com/67983433/153740313-0a9155cc-4b18-493b-bcc9-77a3c34edd64.png)
 ## Parte 2: Se da la instrucción de que se pinte en blanco, osea que la pantalla siga como en su inicio
 ![image](https://user-images.githubusercontent.com/67983433/153740349-d329224e-8d23-41f3-b34c-2fa5db1164c6.png)
